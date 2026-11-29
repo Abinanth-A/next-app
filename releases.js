@@ -1,9 +1,33 @@
 // Single source of truth for Next app releases
 const RELEASES_DATA = [
+                {
+        version: "v1.2.0",
+        date: "29 November 2026",
+        isLatest: true,
+        groups: [
+            {
+                type: "New",
+                items: [
+                    "Skipped tasks now come back: skip a task and it goes to the back of the line, then returns until you complete it. \"All done\" only shows when nothing is left.",
+                     "Automatic update check: Next now tells you when a new version is ready, with a small popup. It only checks when you open the app, shows nothing if you're up to date or offline, and can be turned off in Settings. It's the only thing in Next that uses the internet."
+                ]
+            },
+            {
+                type: "Improved",
+                items: [
+                    "Simpler Next: energy matching has been removed. The next task is now chosen by due date, with Important tasks first.",
+                    "Reminders no longer fire after you complete a task, whether you complete it from the widget, from the notification or in the app.",
+                    "Recurring tasks now set up their next reminders right away, and a recurring task completed from the widget gets its next occurrence.",
+                    "Long task titles on the widget are tidier: up to two lines, a clean ending, and the star sits right before the title.",
+                    "The widget responds and refreshes faster after Complete and Skip."
+                ]
+            }
+        ]
+    },
             {
         version: "v1.1.10",
         date: "12 November 2026",
-        isLatest: true,
+        isLatest: false,
         groups: [
             {
                 type: "Improved",
